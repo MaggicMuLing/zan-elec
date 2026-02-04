@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+*.vue.js
+.vscode/settings.json
+.idea
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+out
